@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple Run Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-overlay">
+            <div class="score-display">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="distance">Distance: <span id="distance">0</span>m</div>
+            </div>
+            
+            <div class="start-screen" id="startScreen">
+                <h1>Temple Run</h1>
+                <p>Use A/D or Arrow Keys to move left/right</p>
+                <p>Use W or Space to jump</p>
+                <p>Use S to slide</p>
+                <button id="startBtn">Start Game</button>
+            </div>
+            
+            <div class="game-over-screen" id="gameOverScreen" style="display: none;">
+                <h2>Game Over!</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <p>Distance: <span id="finalDistance">0</span>m</p>
+                <button id="restartBtn">Play Again</button>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
